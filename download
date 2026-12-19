@@ -1,0 +1,12 @@
+# Compiled binaries
+*.o
+*.exe
+*.out
+division_simulator
+
+# Code::Blocks project files
+*.cbp
+*.depend
+*.layout
+bin/
+obj/
